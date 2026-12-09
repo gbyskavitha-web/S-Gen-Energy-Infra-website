@@ -54,55 +54,188 @@
         }
       }
       /* OUR PROJECTS — video size + filter buttons (kept here so it always works) */
-      .projects-video { max-width: 720px; margin: 0 auto 36px; }
+      .projects-video {
+        max-width: 720px;
+        margin: 0 auto 36px;
+      }
       .projects-video video {
-        display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover;
-        border-radius: 16px; background: #000;
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+        border-radius: 16px;
+        background: #000;
         box-shadow: 0 18px 40px rgba(10, 31, 61, 0.25);
       }
-      .project-filters { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
-      .pf-btn {
-        font: inherit; font-weight: 600; font-size: 0.92rem; cursor: pointer;
-        padding: 9px 20px; border-radius: 30px; border: 1.5px solid #e3e9f1;
-        background: #fff; color: #0a1f3d; transition: all 0.25s;
+      .project-filters {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-bottom: 28px;
       }
-      .pf-btn:hover { border-color: #03831c; color: #03831c; }
-      .pf-btn.active { background: #03831c; border-color: #03831c; color: #fff; }
-      .project-grid.filtered .project-item:first-child { grid-column: auto; grid-row: auto; aspect-ratio: 4 / 3; }
-      .project-grid.filtered .project-item:first-child strong { font-size: inherit; }
-      @media (max-width: 768px) { .projects-video { margin-bottom: 24px; } .pf-btn { padding: 7px 14px; font-size: 0.85rem; } }
+      .pf-btn {
+        font: inherit;
+        font-weight: 600;
+        font-size: 0.92rem;
+        cursor: pointer;
+        padding: 9px 20px;
+        border-radius: 30px;
+        border: 1.5px solid #e3e9f1;
+        background: #fff;
+        color: #0a1f3d;
+        transition: all 0.25s;
+      }
+      .pf-btn:hover {
+        border-color: #03831c;
+        color: #03831c;
+      }
+      .pf-btn.active {
+        background: #03831c;
+        border-color: #03831c;
+        color: #fff;
+      }
+      .project-grid.filtered .project-item:first-child {
+        grid-column: auto;
+        grid-row: auto;
+        aspect-ratio: 4 / 3;
+      }
+      .project-grid.filtered .project-item:first-child strong {
+        font-size: inherit;
+      }
+      @media (max-width: 768px) {
+        .projects-video {
+          margin-bottom: 24px;
+        }
+        .pf-btn {
+          padding: 7px 14px;
+          font-size: 0.85rem;
+        }
+      }
       /* QUALITY — certificate cards (kept here so it always works) */
-      .certs { margin-top: 56px; text-align: center; }
-      .certs-title { color: #fff; font-size: 1.5rem; margin-bottom: 26px; }
-      .certs-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
-      .cert-card { display: block; background: #fff; border-radius: 14px; padding: 14px 14px 18px;
-        text-decoration: none; box-shadow: 0 12px 28px rgba(0,0,0,0.18); transition: transform 0.3s; }
-      .cert-card:hover { transform: translateY(-6px); }
-      .cert-img { height: 220px; overflow: hidden; margin-bottom: 12px; background: #f4f6f9; border-radius: 8px; }
-      .cert-img img { width: 100%; height: 100%; object-fit: contain; display: block; }
-      .cert-card h4 { font-size: 1.05rem; margin-bottom: 4px; color: #0a1f3d; }
-      .cert-card span { font-size: 0.85rem; color: #5b6b80; }
-      .certs-hint { color: rgba(255,255,255,0.75); font-size: 0.85rem; margin-top: 16px; }
-      .policy-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
-      @media (max-width: 900px) { .certs-grid { grid-template-columns: repeat(2, 1fr); } }
-      @media (max-width: 420px) { .cert-img { height: 170px; } }
+      .certs {
+        margin-top: 56px;
+        text-align: center;
+      }
+      .certs-title {
+        color: #fff;
+        font-size: 1.5rem;
+        margin-bottom: 26px;
+      }
+      .certs-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 22px;
+      }
+      .cert-card {
+        display: block;
+        background: #fff;
+        border-radius: 14px;
+        padding: 14px 14px 18px;
+        text-decoration: none;
+        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
+        transition: transform 0.3s;
+      }
+      .cert-card:hover {
+        transform: translateY(-6px);
+      }
+      .cert-img {
+        height: 220px;
+        overflow: hidden;
+        margin-bottom: 12px;
+        background: #f4f6f9;
+        border-radius: 8px;
+      }
+      .cert-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        display: block;
+      }
+      .cert-card h4 {
+        font-size: 1.05rem;
+        margin-bottom: 4px;
+        color: #0a1f3d;
+      }
+      .cert-card span {
+        font-size: 0.85rem;
+        color: #5b6b80;
+      }
+      .certs-hint {
+        color: rgba(255, 255, 255, 0.75);
+        font-size: 0.85rem;
+        margin-top: 16px;
+      }
+      .policy-actions {
+        display: flex;
+        gap: 14px;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+      @media (max-width: 900px) {
+        .certs-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      @media (max-width: 420px) {
+        .cert-img {
+          height: 170px;
+        }
+      }
       /* CLIENTS — logo boxes */
-      .clients-track { animation-duration: 60s; }
-      .client-item { width: 180px; height: 96px; padding: 14px 20px; }
-      .client-item img { max-height: 62px; max-width: 100%; } /* grey logos, original colour on mouse hover */
+      .clients-track {
+        animation-duration: 60s;
+      }
+      .client-item {
+        width: 180px;
+        height: 96px;
+        padding: 14px 20px;
+      }
+      .client-item img {
+        max-height: 62px;
+        max-width: 100%;
+      } /* grey logos, original colour on mouse hover */
       /* MOBILE — top bar shows phone, email, licence and working hours (2 lines) */
       @media (max-width: 768px) {
-        :root { --topbar-h: 62px; }
-        .topbar { height: auto; padding: 6px 0; }
-        .topbar-inner { flex-direction: column; gap: 3px; justify-content: center; }
-        .topbar-left, .topbar-right { display: flex !important; justify-content: center; flex-wrap: wrap; gap: 4px 14px; font-size: 0.74rem; }
-        .topbar-left a:last-child { display: inline-flex !important; }
-        .topbar svg { width: 13px; height: 13px; }
+        :root {
+          --topbar-h: 62px;
+        }
+        .topbar {
+          height: auto;
+          padding: 6px 0;
+        }
+        .topbar-inner {
+          flex-direction: column;
+          gap: 3px;
+          justify-content: center;
+        }
+        .topbar-left,
+        .topbar-right {
+          display: flex !important;
+          justify-content: center;
+          flex-wrap: wrap;
+          gap: 4px 14px;
+          font-size: 0.74rem;
+        }
+        .topbar-left a:last-child {
+          display: inline-flex !important;
+        }
+        .topbar svg {
+          width: 13px;
+          height: 13px;
+        }
         /* hero text: more space from the left edge */
-        .hero-content { padding-left: 28px; padding-right: 24px; }
+        .hero-content {
+          padding-left: 28px;
+          padding-right: 24px;
+        }
       }
       @media (max-width: 400px) {
-        .topbar-left, .topbar-right { font-size: 0.68rem; gap: 3px 10px; }
+        .topbar-left,
+        .topbar-right {
+          font-size: 0.68rem;
+          gap: 3px 10px;
+        }
       }
     </style>
   </head>
@@ -131,7 +264,7 @@
         <div class="topbar-right">
           <span class="badge-mini">“A” Grade Licence No: EA 3293</span>
           <span class="topbar-sep">|</span>
-          <span>Mon – Sat : 9:00 AM – 6:00 PM</span>
+          <span>Mon – Sat : 9:30 AM – 6:30 PM</span>
         </div>
       </div>
     </div>
@@ -216,7 +349,9 @@
         <div
           class="hero-slide hero-slide-ev"
           style="
-            background-image: url(&quot;EV Charging staion busdepo.jpeg&quot;), url(&quot;images/EV Charging staion busdepo.jpeg&quot;);
+            background-image:
+              url(&quot;EV Charging staion busdepo.jpeg&quot;),
+              url(&quot;images/EV Charging staion busdepo.jpeg&quot;);
           "
         >
           <div class="hero-overlay"></div>
@@ -242,7 +377,9 @@
         <div
           class="hero-slide"
           style="
-            background-image: url(&quot;Indoor-Modern-Design-Factory-Industrial-New-Energy-Resources-LED-Panel-Light-Cleanroom.avif&quot;), url(&quot;images/Indoor-Modern-Design-Factory-Industrial-New-Energy-Resources-LED-Panel-Light-Cleanroom.avif&quot;);
+            background-image:
+              url(&quot;Indoor-Modern-Design-Factory-Industrial-New-Energy-Resources-LED-Panel-Light-Cleanroom.avif&quot;),
+              url(&quot;images/Indoor-Modern-Design-Factory-Industrial-New-Energy-Resources-LED-Panel-Light-Cleanroom.avif&quot;);
           "
         >
           <div class="hero-overlay"></div>
@@ -264,7 +401,9 @@
         <div
           class="hero-slide"
           style="
-            background-image: url(&quot;ht testing service image.webp&quot;), url(&quot;images/ht testing service image.webp&quot;);
+            background-image:
+              url(&quot;ht testing service image.webp&quot;),
+              url(&quot;images/ht testing service image.webp&quot;);
           "
         >
           <div class="hero-overlay"></div>
@@ -288,7 +427,9 @@
         <div
           class="hero-slide"
           style="
-            background-image: url(&quot;LED-Lighting-Solution-for-Healthcare-Industries.webp&quot;), url(&quot;images/LED-Lighting-Solution-for-Healthcare-Industries.webp&quot;);
+            background-image:
+              url(&quot;LED-Lighting-Solution-for-Healthcare-Industries.webp&quot;),
+              url(&quot;images/LED-Lighting-Solution-for-Healthcare-Industries.webp&quot;);
           "
         >
           <div class="hero-overlay"></div>
@@ -312,7 +453,9 @@
         <div
           class="hero-slide"
           style="
-            background-image: url(&quot;lt-panel-installation-service.jpg&quot;), url(&quot;images/lt-panel-installation-service.jpg&quot;);
+            background-image:
+              url(&quot;lt-panel-installation-service.jpg&quot;),
+              url(&quot;images/lt-panel-installation-service.jpg&quot;);
           "
         >
           <div class="hero-overlay"></div>
@@ -656,7 +799,9 @@
             <div class="service-icon">
               <svg viewBox="0 0 24 24" aria-hidden="true">
                 <rect x="3" y="3" width="11" height="18" rx="2" />
-                <path d="M7 21v-4M14 9h2a2 2 0 0 1 2 2v5a2 2 0 0 0 4 0V8l-3-3" />
+                <path
+                  d="M7 21v-4M14 9h2a2 2 0 0 1 2 2v5a2 2 0 0 0 4 0V8l-3-3"
+                />
                 <path d="m9 7-2 4h3l-2 4" />
               </svg>
             </div>
@@ -871,12 +1016,23 @@
         <div class="products-grid products-grid--10">
           <article class="product-card reveal">
             <div class="product-media">
-              <img src="images/products/pcc.jpg" onerror="this.onerror=null;this.src=this.src.replace('/products/','/')" alt="PCC Panels" loading="lazy" />
+              <img
+                src="images/products/pcc.jpg"
+                onerror="
+                  this.onerror = null;
+                  this.src = this.src.replace('/products/', '/');
+                "
+                alt="PCC Panels"
+                loading="lazy"
+              />
             </div>
             <div class="product-body">
               <span class="product-tag">Power Control</span>
               <h3>PCC Panels</h3>
-              <p>Main power distribution panels for plants, buildings and industries.</p>
+              <p>
+                Main power distribution panels for plants, buildings and
+                industries.
+              </p>
               <a href="#contact" class="btn-link"
                 >Enquire Now <span aria-hidden="true">→</span></a
               >
@@ -884,12 +1040,23 @@
           </article>
           <article class="product-card reveal">
             <div class="product-media">
-              <img src="images/products/mcc.jpg" onerror="this.onerror=null;this.src=this.src.replace('/products/','/')" alt="MCC Panels" loading="lazy" />
+              <img
+                src="images/products/mcc.jpg"
+                onerror="
+                  this.onerror = null;
+                  this.src = this.src.replace('/products/', '/');
+                "
+                alt="MCC Panels"
+                loading="lazy"
+              />
             </div>
             <div class="product-body">
               <span class="product-tag">Motor Control</span>
               <h3>MCC Panels</h3>
-              <p>Motor Control Centres to start, protect and control motors safely.</p>
+              <p>
+                Motor Control Centres to start, protect and control motors
+                safely.
+              </p>
               <a href="#contact" class="btn-link"
                 >Enquire Now <span aria-hidden="true">→</span></a
               >
@@ -897,12 +1064,23 @@
           </article>
           <article class="product-card reveal">
             <div class="product-media">
-              <img src="images/products/distribution.jpg" onerror="this.onerror=null;this.src=this.src.replace('/products/','/')" alt="Distribution Panels" loading="lazy" />
+              <img
+                src="images/products/distribution.jpg"
+                onerror="
+                  this.onerror = null;
+                  this.src = this.src.replace('/products/', '/');
+                "
+                alt="Distribution Panels"
+                loading="lazy"
+              />
             </div>
             <div class="product-body">
               <span class="product-tag">Distribution</span>
               <h3>Distribution Panels</h3>
-              <p>Feeder and distribution boards for safe, reliable power distribution.</p>
+              <p>
+                Feeder and distribution boards for safe, reliable power
+                distribution.
+              </p>
               <a href="#contact" class="btn-link"
                 >Enquire Now <span aria-hidden="true">→</span></a
               >
@@ -910,12 +1088,23 @@
           </article>
           <article class="product-card reveal">
             <div class="product-media">
-              <img src="images/products/amf.jpg" onerror="this.onerror=null;this.src=this.src.replace('/products/','/')" alt="AMF Panels" loading="lazy" />
+              <img
+                src="images/products/amf.jpg"
+                onerror="
+                  this.onerror = null;
+                  this.src = this.src.replace('/products/', '/');
+                "
+                alt="AMF Panels"
+                loading="lazy"
+              />
             </div>
             <div class="product-body">
               <span class="product-tag">Auto Changeover</span>
               <h3>AMF Panels</h3>
-              <p>Auto Mains Failure panels that switch to the DG automatically during power cuts.</p>
+              <p>
+                Auto Mains Failure panels that switch to the DG automatically
+                during power cuts.
+              </p>
               <a href="#contact" class="btn-link"
                 >Enquire Now <span aria-hidden="true">→</span></a
               >
@@ -923,12 +1112,23 @@
           </article>
           <article class="product-card reveal">
             <div class="product-media">
-              <img src="images/products/synchronising.jpg" onerror="this.onerror=null;this.src=this.src.replace('/products/','/')" alt="Synchronising Panels" loading="lazy" />
+              <img
+                src="images/products/synchronising.jpg"
+                onerror="
+                  this.onerror = null;
+                  this.src = this.src.replace('/products/', '/');
+                "
+                alt="Synchronising Panels"
+                loading="lazy"
+              />
             </div>
             <div class="product-body">
               <span class="product-tag">DG Sync</span>
               <h3>Synchronising Panels</h3>
-              <p>Run multiple DG sets together in sync, sharing the load smoothly.</p>
+              <p>
+                Run multiple DG sets together in sync, sharing the load
+                smoothly.
+              </p>
               <a href="#contact" class="btn-link"
                 >Enquire Now <span aria-hidden="true">→</span></a
               >
@@ -936,7 +1136,15 @@
           </article>
           <article class="product-card reveal">
             <div class="product-media">
-              <img src="images/products/dg.jpg" onerror="this.onerror=null;this.src=this.src.replace('/products/','/')" alt="DG Panels" loading="lazy" />
+              <img
+                src="images/products/dg.jpg"
+                onerror="
+                  this.onerror = null;
+                  this.src = this.src.replace('/products/', '/');
+                "
+                alt="DG Panels"
+                loading="lazy"
+              />
             </div>
             <div class="product-body">
               <span class="product-tag">Generator</span>
@@ -949,7 +1157,15 @@
           </article>
           <article class="product-card reveal">
             <div class="product-media">
-              <img src="images/products/bus-duct.jpg" onerror="this.onerror=null;this.src=this.src.replace('/products/','/')" alt="Bus Ducts" loading="lazy" />
+              <img
+                src="images/products/bus-duct.jpg"
+                onerror="
+                  this.onerror = null;
+                  this.src = this.src.replace('/products/', '/');
+                "
+                alt="Bus Ducts"
+                loading="lazy"
+              />
             </div>
             <div class="product-body">
               <span class="product-tag">Power Transfer</span>
@@ -962,12 +1178,22 @@
           </article>
           <article class="product-card reveal">
             <div class="product-media">
-              <img src="images/products/lt-metering.jpg" onerror="this.onerror=null;this.src=this.src.replace('/products/','/')" alt="LT Metering Panels" loading="lazy" />
+              <img
+                src="images/products/lt-metering.jpg"
+                onerror="
+                  this.onerror = null;
+                  this.src = this.src.replace('/products/', '/');
+                "
+                alt="LT Metering Panels"
+                loading="lazy"
+              />
             </div>
             <div class="product-body">
               <span class="product-tag">Metering</span>
               <h3>LT Metering Panels</h3>
-              <p>Metering panels for accurate energy measurement and billing.</p>
+              <p>
+                Metering panels for accurate energy measurement and billing.
+              </p>
               <a href="#contact" class="btn-link"
                 >Enquire Now <span aria-hidden="true">→</span></a
               >
@@ -975,12 +1201,23 @@
           </article>
           <article class="product-card reveal">
             <div class="product-media">
-              <img src="images/products/capacitor.jpg" onerror="this.onerror=null;this.src=this.src.replace('/products/','/')" alt="Capacitor Panels" loading="lazy" />
+              <img
+                src="images/products/capacitor.jpg"
+                onerror="
+                  this.onerror = null;
+                  this.src = this.src.replace('/products/', '/');
+                "
+                alt="Capacitor Panels"
+                loading="lazy"
+              />
             </div>
             <div class="product-body">
               <span class="product-tag">Power Factor</span>
               <h3>Capacitor Panels</h3>
-              <p>Capacitor and APFC panels to improve power factor and cut energy bills.</p>
+              <p>
+                Capacitor and APFC panels to improve power factor and cut energy
+                bills.
+              </p>
               <a href="#contact" class="btn-link"
                 >Enquire Now <span aria-hidden="true">→</span></a
               >
@@ -988,12 +1225,23 @@
           </article>
           <article class="product-card reveal">
             <div class="product-media">
-              <img src="images/products/drive.jpg" onerror="this.onerror=null;this.src=this.src.replace('/products/','/')" alt="Drive Panels" loading="lazy" />
+              <img
+                src="images/products/drive.jpg"
+                onerror="
+                  this.onerror = null;
+                  this.src = this.src.replace('/products/', '/');
+                "
+                alt="Drive Panels"
+                loading="lazy"
+              />
             </div>
             <div class="product-body">
               <span class="product-tag">VFD / AC Drive</span>
               <h3>Drive Panels</h3>
-              <p>VFD panels for energy-efficient motor speed control and soft start.</p>
+              <p>
+                VFD panels for energy-efficient motor speed control and soft
+                start.
+              </p>
               <a href="#contact" class="btn-link"
                 >Enquire Now <span aria-hidden="true">→</span></a
               >
@@ -1036,10 +1284,18 @@
 
         <!-- Filter buttons -->
         <div class="project-filters reveal" aria-label="Filter projects">
-          <button type="button" class="pf-btn active" data-filter="all">All Projects</button>
-          <button type="button" class="pf-btn" data-filter="ev">EV Charging</button>
-          <button type="button" class="pf-btn" data-filter="industrial">Industrial</button>
-          <button type="button" class="pf-btn" data-filter="commercial">Commercial</button>
+          <button type="button" class="pf-btn active" data-filter="all">
+            All Projects
+          </button>
+          <button type="button" class="pf-btn" data-filter="ev">
+            EV Charging
+          </button>
+          <button type="button" class="pf-btn" data-filter="industrial">
+            Industrial
+          </button>
+          <button type="button" class="pf-btn" data-filter="commercial">
+            Commercial
+          </button>
         </div>
 
         <div class="project-grid" id="projectGrid">
@@ -1051,7 +1307,10 @@
           >
             <img
               src="images/projects/project-01.jpg"
-              onerror="this.onerror=null;this.src=this.src.replace('/projects/','/')"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/projects/', '/');
+              "
               alt="MTC Electric Bus Depot, Chennai"
               loading="lazy"
             />
@@ -1068,7 +1327,10 @@
           >
             <img
               src="images/projects/project-02.jpg"
-              onerror="this.onerror=null;this.src=this.src.replace('/projects/','/')"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/projects/', '/');
+              "
               alt="240 kW Bus Charging Stations"
               loading="lazy"
             />
@@ -1085,7 +1347,10 @@
           >
             <img
               src="images/projects/project-20.jpg"
-              onerror="this.onerror=null;this.src=this.src.replace('/projects/','/')"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/projects/', '/');
+              "
               alt="OHM Electric Bus Depot, Chennai"
               loading="lazy"
             />
@@ -1102,13 +1367,19 @@
           >
             <img
               src="images/projects/project-14.jpg"
-              onerror="this.onerror=null;this.src=this.src.replace('/projects/','/')"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/projects/', '/');
+              "
               alt="Panel Commissioning – Chansung Component India, Oragadam"
               loading="lazy"
             />
             <span class="project-info"
               ><span class="project-tag">Industrial</span
-              ><strong>Panel Commissioning – Chansung Component India, Oragadam</strong></span
+              ><strong
+                >Panel Commissioning – Chansung Component India,
+                Oragadam</strong
+              ></span
             >
           </a>
           <a
@@ -1119,7 +1390,10 @@
           >
             <img
               src="images/projects/project-03.jpg"
-              onerror="this.onerror=null;this.src=this.src.replace('/projects/','/')"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/projects/', '/');
+              "
               alt="EV Fast Charging Station"
               loading="lazy"
             />
@@ -1136,7 +1410,10 @@
           >
             <img
               src="images/projects/project-16.jpg"
-              onerror="this.onerror=null;this.src=this.src.replace('/projects/','/')"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/projects/', '/');
+              "
               alt="Outdoor HT Panels with Safety Fencing"
               loading="lazy"
             />
@@ -1153,7 +1430,10 @@
           >
             <img
               src="images/projects/project-19.jpg"
-              onerror="this.onerror=null;this.src=this.src.replace('/projects/','/')"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/projects/', '/');
+              "
               alt="Office Electrification – Vilwatech Enabler"
               loading="lazy"
             />
@@ -1170,7 +1450,10 @@
           >
             <img
               src="images/projects/project-21.jpg"
-              onerror="this.onerror=null;this.src=this.src.replace('/projects/','/')"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/projects/', '/');
+              "
               alt="240 kW Ultra-Fast Chargers, Chennai"
               loading="lazy"
             />
@@ -1187,7 +1470,10 @@
           >
             <img
               src="images/projects/project-15.jpg"
-              onerror="this.onerror=null;this.src=this.src.replace('/projects/','/')"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/projects/', '/');
+              "
               alt="LT Power Panels – Chansung Component India"
               loading="lazy"
             />
@@ -1204,7 +1490,10 @@
           >
             <img
               src="images/projects/project-17.jpg"
-              onerror="this.onerror=null;this.src=this.src.replace('/projects/','/')"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/projects/', '/');
+              "
               alt="Transformer Installation"
               loading="lazy"
             />
@@ -1221,7 +1510,10 @@
           >
             <img
               src="images/projects/project-04.jpg"
-              onerror="this.onerror=null;this.src=this.src.replace('/projects/','/')"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/projects/', '/');
+              "
               alt="Highway EV Charging Hub"
               loading="lazy"
             />
@@ -1238,7 +1530,10 @@
           >
             <img
               src="images/projects/project-06.jpg"
-              onerror="this.onerror=null;this.src=this.src.replace('/projects/','/')"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/projects/', '/');
+              "
               alt="HT Yard &amp; Transformer Installation"
               loading="lazy"
             />
@@ -1255,7 +1550,10 @@
           >
             <img
               src="images/projects/project-18.jpg"
-              onerror="this.onerror=null;this.src=this.src.replace('/projects/','/')"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/projects/', '/');
+              "
               alt="Outdoor PCC Panel"
               loading="lazy"
             />
@@ -1272,7 +1570,10 @@
           >
             <img
               src="images/projects/project-05.jpg"
-              onerror="this.onerror=null;this.src=this.src.replace('/projects/','/')"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/projects/', '/');
+              "
               alt="DC Fast Charger Installation"
               loading="lazy"
             />
@@ -1289,7 +1590,10 @@
           >
             <img
               src="images/projects/project-07.jpg"
-              onerror="this.onerror=null;this.src=this.src.replace('/projects/','/')"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/projects/', '/');
+              "
               alt="HT Cable Termination &amp; CT Panel"
               loading="lazy"
             />
@@ -1306,7 +1610,10 @@
           >
             <img
               src="images/projects/project-08.jpg"
-              onerror="this.onerror=null;this.src=this.src.replace('/projects/','/')"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/projects/', '/');
+              "
               alt="Main LT Panel Installation"
               loading="lazy"
             />
@@ -1323,7 +1630,10 @@
           >
             <img
               src="images/projects/project-09.jpg"
-              onerror="this.onerror=null;this.src=this.src.replace('/projects/','/')"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/projects/', '/');
+              "
               alt="Distribution Panel Room"
               loading="lazy"
             />
@@ -1340,7 +1650,10 @@
           >
             <img
               src="images/projects/project-10.jpg"
-              onerror="this.onerror=null;this.src=this.src.replace('/projects/','/')"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/projects/', '/');
+              "
               alt="PCC Panel with Cable Tray Works"
               loading="lazy"
             />
@@ -1357,7 +1670,10 @@
           >
             <img
               src="images/projects/project-11.jpg"
-              onerror="this.onerror=null;this.src=this.src.replace('/projects/','/')"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/projects/', '/');
+              "
               alt="UPS Input &amp; Output Panels"
               loading="lazy"
             />
@@ -1374,7 +1690,10 @@
           >
             <img
               src="images/projects/project-12.jpg"
-              onerror="this.onerror=null;this.src=this.src.replace('/projects/','/')"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/projects/', '/');
+              "
               alt="Office Electrical &amp; Lighting Works"
               loading="lazy"
             />
@@ -1391,7 +1710,10 @@
           >
             <img
               src="images/projects/project-13.jpg"
-              onerror="this.onerror=null;this.src=this.src.replace('/projects/','/')"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/projects/', '/');
+              "
               alt="Sub-Distribution Panels"
               loading="lazy"
             />
@@ -1410,11 +1732,14 @@
             btns.forEach(function (btn) {
               btn.addEventListener("click", function () {
                 var f = btn.getAttribute("data-filter");
-                btns.forEach(function (b) { b.classList.remove("active"); });
+                btns.forEach(function (b) {
+                  b.classList.remove("active");
+                });
                 btn.classList.add("active");
                 grid.classList.toggle("filtered", f !== "all");
                 grid.querySelectorAll(".project-item").forEach(function (item) {
-                  item.style.display = f === "all" || item.dataset.cat === f ? "" : "none";
+                  item.style.display =
+                    f === "all" || item.dataset.cat === f ? "" : "none";
                 });
               });
             });
@@ -1477,26 +1802,86 @@
         <div class="certs reveal">
           <h3 class="certs-title">Our Certifications</h3>
           <div class="certs-grid">
-          <a class="cert-card" href="images/certificates/cpri-iec-61439.jpg" target="_blank" rel="noopener">
-            <div class="cert-img"><img src="images/certificates/cpri-iec-61439.jpg" onerror="this.onerror=null;this.src=this.src.replace('/certificates/','/')" alt="CPRI Tested certificate" loading="lazy" /></div>
-            <h4>CPRI Tested</h4>
-            <span>IEC 61439 Partial Type Test (PTTA)</span>
-          </a>
-          <a class="cert-card" href="images/certificates/iso-9001.jpg" target="_blank" rel="noopener">
-            <div class="cert-img"><img src="images/certificates/iso-9001.jpg" onerror="this.onerror=null;this.src=this.src.replace('/certificates/','/')" alt="ISO 9001:2015 certificate" loading="lazy" /></div>
-            <h4>ISO 9001:2015</h4>
-            <span>Quality Management System</span>
-          </a>
-          <a class="cert-card" href="images/certificates/iso-14001.jpg" target="_blank" rel="noopener">
-            <div class="cert-img"><img src="images/certificates/iso-14001.jpg" onerror="this.onerror=null;this.src=this.src.replace('/certificates/','/')" alt="ISO 14001:2015 certificate" loading="lazy" /></div>
-            <h4>ISO 14001:2015</h4>
-            <span>Environmental Management System</span>
-          </a>
-          <a class="cert-card" href="images/certificates/iso-45001.jpg" target="_blank" rel="noopener">
-            <div class="cert-img"><img src="images/certificates/iso-45001.jpg" onerror="this.onerror=null;this.src=this.src.replace('/certificates/','/')" alt="ISO 45001:2018 certificate" loading="lazy" /></div>
-            <h4>ISO 45001:2018</h4>
-            <span>Occupational Health &amp; Safety</span>
-          </a>
+            <a
+              class="cert-card"
+              href="images/certificates/cpri-iec-61439.jpg"
+              target="_blank"
+              rel="noopener"
+            >
+              <div class="cert-img">
+                <img
+                  src="images/certificates/cpri-iec-61439.jpg"
+                  onerror="
+                    this.onerror = null;
+                    this.src = this.src.replace('/certificates/', '/');
+                  "
+                  alt="CPRI Tested certificate"
+                  loading="lazy"
+                />
+              </div>
+              <h4>CPRI Tested</h4>
+              <span>IEC 61439 Partial Type Test (PTTA)</span>
+            </a>
+            <a
+              class="cert-card"
+              href="images/certificates/iso-9001.jpg"
+              target="_blank"
+              rel="noopener"
+            >
+              <div class="cert-img">
+                <img
+                  src="images/certificates/iso-9001.jpg"
+                  onerror="
+                    this.onerror = null;
+                    this.src = this.src.replace('/certificates/', '/');
+                  "
+                  alt="ISO 9001:2015 certificate"
+                  loading="lazy"
+                />
+              </div>
+              <h4>ISO 9001:2015</h4>
+              <span>Quality Management System</span>
+            </a>
+            <a
+              class="cert-card"
+              href="images/certificates/iso-14001.jpg"
+              target="_blank"
+              rel="noopener"
+            >
+              <div class="cert-img">
+                <img
+                  src="images/certificates/iso-14001.jpg"
+                  onerror="
+                    this.onerror = null;
+                    this.src = this.src.replace('/certificates/', '/');
+                  "
+                  alt="ISO 14001:2015 certificate"
+                  loading="lazy"
+                />
+              </div>
+              <h4>ISO 14001:2015</h4>
+              <span>Environmental Management System</span>
+            </a>
+            <a
+              class="cert-card"
+              href="images/certificates/iso-45001.jpg"
+              target="_blank"
+              rel="noopener"
+            >
+              <div class="cert-img">
+                <img
+                  src="images/certificates/iso-45001.jpg"
+                  onerror="
+                    this.onerror = null;
+                    this.src = this.src.replace('/certificates/', '/');
+                  "
+                  alt="ISO 45001:2018 certificate"
+                  loading="lazy"
+                />
+              </div>
+              <h4>ISO 45001:2018</h4>
+              <span>Occupational Health &amp; Safety</span>
+            </a>
           </div>
           <p class="certs-hint">Click a certificate to view it full size.</p>
         </div>
@@ -1513,7 +1898,8 @@
           </a>
           -->
           <a
-            href="images/S-Gen profile.pdf" download
+            href="images/S-Gen profile.pdf"
+            download
             class="btn btn-light"
             target="_blank"
             rel="noopener"
@@ -1623,7 +2009,11 @@
             method="POST"
             enctype="multipart/form-data"
           >
-            <input type="hidden" name="_subject" value="New job application from S-Gen website" />
+            <input
+              type="hidden"
+              name="_subject"
+              value="New job application from S-Gen website"
+            />
             <input type="hidden" name="_template" value="table" />
             <input type="hidden" name="position" id="positionField" value="" />
             <h3 id="applyTitle">
@@ -1684,29 +2074,259 @@
       </div>
       <div class="clients-marquee" aria-label="Our clients">
         <ul class="clients-track" id="clientsList">
-          <li class="client-item"><img src="images/clients/siemens.png" onerror="this.onerror=null;this.src=this.src.replace('/clients/','/')" alt="Siemens" loading="lazy" /></li>
-          <li class="client-item"><img src="images/clients/hyundai.png" onerror="this.onerror=null;this.src=this.src.replace('/clients/','/')" alt="Hyundai" loading="lazy" /></li>
-          <li class="client-item"><img src="images/clients/murugappa.png" onerror="this.onerror=null;this.src=this.src.replace('/clients/','/')" alt="Murugappa Group" loading="lazy" /></li>
-          <li class="client-item"><img src="images/clients/tvs-sundaram.png" onerror="this.onerror=null;this.src=this.src.replace('/clients/','/')" alt="TVS Sundaram Motors" loading="lazy" /></li>
-          <li class="client-item"><img src="images/clients/chargezone.png" onerror="this.onerror=null;this.src=this.src.replace('/clients/','/')" alt="ChargeZone" loading="lazy" /></li>
-          <li class="client-item"><img src="images/clients/statiq.png" onerror="this.onerror=null;this.src=this.src.replace('/clients/','/')" alt="Statiq" loading="lazy" /></li>
-          <li class="client-item"><img src="images/clients/delta.png" onerror="this.onerror=null;this.src=this.src.replace('/clients/','/')" alt="Delta EV Charging Solutions" loading="lazy" /></li>
-          <li class="client-item"><img src="images/clients/sona-comstar.png" onerror="this.onerror=null;this.src=this.src.replace('/clients/','/')" alt="Sona Comstar" loading="lazy" /></li>
-          <li class="client-item"><img src="images/clients/ti-india.png" onerror="this.onerror=null;this.src=this.src.replace('/clients/','/')" alt="TI India" loading="lazy" /></li>
-          <li class="client-item"><img src="images/clients/srf.png" onerror="this.onerror=null;this.src=this.src.replace('/clients/','/')" alt="SRF" loading="lazy" /></li>
-          <li class="client-item"><img src="images/clients/caplin-point.png" onerror="this.onerror=null;this.src=this.src.replace('/clients/','/')" alt="Caplin Point Laboratories" loading="lazy" /></li>
-          <li class="client-item"><img src="images/clients/axon.png" onerror="this.onerror=null;this.src=this.src.replace('/clients/','/')" alt="Axon Drugs" loading="lazy" /></li>
-          <li class="client-item"><img src="images/clients/eriez.png" onerror="this.onerror=null;this.src=this.src.replace('/clients/','/')" alt="Eriez" loading="lazy" /></li>
-          <li class="client-item"><img src="images/clients/krishna-group.png" onerror="this.onerror=null;this.src=this.src.replace('/clients/','/')" alt="Krishna Group" loading="lazy" /></li>
-          <li class="client-item"><img src="images/clients/reep.png" onerror="this.onerror=null;this.src=this.src.replace('/clients/','/')" alt="REEP" loading="lazy" /></li>
-          <li class="client-item"><img src="images/clients/ohm.png" onerror="this.onerror=null;this.src=this.src.replace('/clients/','/')" alt="OHM" loading="lazy" /></li>
-          <li class="client-item"><img src="images/clients/sathlokhar.png" onerror="this.onerror=null;this.src=this.src.replace('/clients/','/')" alt="Sathlokhar Synergys" loading="lazy" /></li>
-          <li class="client-item"><img src="images/clients/shoeline.png" onerror="this.onerror=null;this.src=this.src.replace('/clients/','/')" alt="Shoeline" loading="lazy" /></li>
-          <li class="client-item"><img src="images/clients/krishca.png" onerror="this.onerror=null;this.src=this.src.replace('/clients/','/')" alt="Krishca Strapping Solutions" loading="lazy" /></li>
-          <li class="client-item"><img src="images/clients/merit.png" onerror="this.onerror=null;this.src=this.src.replace('/clients/','/')" alt="Merit" loading="lazy" /></li>
-          <li class="client-item"><img src="images/clients/everrenew.png" onerror="this.onerror=null;this.src=this.src.replace('/clients/','/')" alt="Everrenew" loading="lazy" /></li>
-          <li class="client-item"><img src="images/clients/ntc.png" onerror="this.onerror=null;this.src=this.src.replace('/clients/','/')" alt="NTC" loading="lazy" /></li>
-          <li class="client-item"><img src="images/clients/client-leaf.png" onerror="this.onerror=null;this.src=this.src.replace('/clients/','/')" alt="Client" loading="lazy" /></li>
+          <li class="client-item">
+            <img
+              src="images/clients/siemens.png"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/clients/', '/');
+              "
+              alt="Siemens"
+              loading="lazy"
+            />
+          </li>
+          <li class="client-item">
+            <img
+              src="images/clients/hyundai.png"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/clients/', '/');
+              "
+              alt="Hyundai"
+              loading="lazy"
+            />
+          </li>
+          <li class="client-item">
+            <img
+              src="images/clients/murugappa.png"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/clients/', '/');
+              "
+              alt="Murugappa Group"
+              loading="lazy"
+            />
+          </li>
+          <li class="client-item">
+            <img
+              src="images/clients/tvs-sundaram.png"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/clients/', '/');
+              "
+              alt="TVS Sundaram Motors"
+              loading="lazy"
+            />
+          </li>
+          <li class="client-item">
+            <img
+              src="images/clients/chargezone.png"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/clients/', '/');
+              "
+              alt="ChargeZone"
+              loading="lazy"
+            />
+          </li>
+          <li class="client-item">
+            <img
+              src="images/clients/statiq.png"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/clients/', '/');
+              "
+              alt="Statiq"
+              loading="lazy"
+            />
+          </li>
+          <li class="client-item">
+            <img
+              src="images/clients/delta.png"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/clients/', '/');
+              "
+              alt="Delta EV Charging Solutions"
+              loading="lazy"
+            />
+          </li>
+          <li class="client-item">
+            <img
+              src="images/clients/sona-comstar.png"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/clients/', '/');
+              "
+              alt="Sona Comstar"
+              loading="lazy"
+            />
+          </li>
+          <li class="client-item">
+            <img
+              src="images/clients/ti-india.png"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/clients/', '/');
+              "
+              alt="TI India"
+              loading="lazy"
+            />
+          </li>
+          <li class="client-item">
+            <img
+              src="images/clients/srf.png"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/clients/', '/');
+              "
+              alt="SRF"
+              loading="lazy"
+            />
+          </li>
+          <li class="client-item">
+            <img
+              src="images/clients/caplin-point.png"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/clients/', '/');
+              "
+              alt="Caplin Point Laboratories"
+              loading="lazy"
+            />
+          </li>
+          <li class="client-item">
+            <img
+              src="images/clients/axon.png"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/clients/', '/');
+              "
+              alt="Axon Drugs"
+              loading="lazy"
+            />
+          </li>
+          <li class="client-item">
+            <img
+              src="images/clients/eriez.png"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/clients/', '/');
+              "
+              alt="Eriez"
+              loading="lazy"
+            />
+          </li>
+          <li class="client-item">
+            <img
+              src="images/clients/krishna-group.png"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/clients/', '/');
+              "
+              alt="Krishna Group"
+              loading="lazy"
+            />
+          </li>
+          <li class="client-item">
+            <img
+              src="images/clients/reep.png"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/clients/', '/');
+              "
+              alt="REEP"
+              loading="lazy"
+            />
+          </li>
+          <li class="client-item">
+            <img
+              src="images/clients/ohm.png"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/clients/', '/');
+              "
+              alt="OHM"
+              loading="lazy"
+            />
+          </li>
+          <li class="client-item">
+            <img
+              src="images/clients/sathlokhar.png"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/clients/', '/');
+              "
+              alt="Sathlokhar Synergys"
+              loading="lazy"
+            />
+          </li>
+          <li class="client-item">
+            <img
+              src="images/clients/shoeline.png"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/clients/', '/');
+              "
+              alt="Shoeline"
+              loading="lazy"
+            />
+          </li>
+          <li class="client-item">
+            <img
+              src="images/clients/krishca.png"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/clients/', '/');
+              "
+              alt="Krishca Strapping Solutions"
+              loading="lazy"
+            />
+          </li>
+          <li class="client-item">
+            <img
+              src="images/clients/merit.png"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/clients/', '/');
+              "
+              alt="Merit"
+              loading="lazy"
+            />
+          </li>
+          <li class="client-item">
+            <img
+              src="images/clients/everrenew.png"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/clients/', '/');
+              "
+              alt="Everrenew"
+              loading="lazy"
+            />
+          </li>
+          <li class="client-item">
+            <img
+              src="images/clients/ntc.png"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/clients/', '/');
+              "
+              alt="NTC"
+              loading="lazy"
+            />
+          </li>
+          <li class="client-item">
+            <img
+              src="images/clients/client-leaf.png"
+              onerror="
+                this.onerror = null;
+                this.src = this.src.replace('/clients/', '/');
+              "
+              alt="Client"
+              loading="lazy"
+            />
+          </li>
         </ul>
       </div>
     </section>
@@ -1810,7 +2430,11 @@
             method="POST"
           >
             <h3>Send us a message</h3>
-            <input type="hidden" name="_subject" value="New enquiry from S-Gen website" />
+            <input
+              type="hidden"
+              name="_subject"
+              value="New enquiry from S-Gen website"
+            />
             <input type="hidden" name="_template" value="table" />
             <div class="form-row">
               <label>Name *<input name="name" required /></label>
@@ -1879,8 +2503,12 @@
           <ul>
             <li><a href="service.html?s=ev">EV Charging Infrastructure</a></li>
             <li><a href="service.html?s=panels">Panel Manufacturing</a></li>
-            <li><a href="service.html?s=contractor">Electrical Contracting</a></li>
-            <li><a href="service.html?s=testing">Testing &amp; Commissioning</a></li>
+            <li>
+              <a href="service.html?s=contractor">Electrical Contracting</a>
+            </li>
+            <li>
+              <a href="service.html?s=testing">Testing &amp; Commissioning</a>
+            </li>
             <li><a href="service.html?s=solar">Solar EPC</a></li>
             <li><a href="service.html?s=safety">Safety Audit</a></li>
           </ul>
@@ -1953,636 +2581,666 @@
     </script>
     <!-- Site script (inside this file, so it always loads) -->
     <script>
-document.addEventListener("DOMContentLoaded", () => {
-  /* =========================================================
+      document.addEventListener("DOMContentLoaded", () => {
+        /* =========================================================
      BASIC ELEMENTS
      ========================================================= */
-  const header = document.getElementById("siteHeader");
-  const menuBtn = document.getElementById("menuBtn");
-  const mainNav = document.getElementById("mainNav");
-  const yearEl = document.getElementById("year");
-  const backToTop = document.getElementById("backToTop");
+        const header = document.getElementById("siteHeader");
+        const menuBtn = document.getElementById("menuBtn");
+        const mainNav = document.getElementById("mainNav");
+        const yearEl = document.getElementById("year");
+        const backToTop = document.getElementById("backToTop");
 
-  const slides = Array.from(document.querySelectorAll(".hero-slide"));
-  const dotsWrap = document.getElementById("heroPagination");
-  const hero = document.querySelector(".hero-viewport");
-  const progressBar = document.getElementById("heroProgress");
+        const slides = Array.from(document.querySelectorAll(".hero-slide"));
+        const dotsWrap = document.getElementById("heroPagination");
+        const hero = document.querySelector(".hero-viewport");
+        const progressBar = document.getElementById("heroProgress");
 
-  const applyModal = document.getElementById("applyFormWrap");
-  const careersForm = document.getElementById("careersForm");
-  const contactForm = document.getElementById("contactForm");
-  const appliedRole = document.getElementById("appliedRole");
+        const applyModal = document.getElementById("applyFormWrap");
+        const careersForm = document.getElementById("careersForm");
+        const contactForm = document.getElementById("contactForm");
+        const appliedRole = document.getElementById("appliedRole");
 
-  /* =========================================================
+        /* =========================================================
      FOOTER YEAR
      ========================================================= */
-  if (yearEl) yearEl.textContent = new Date().getFullYear();
+        if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-  /* =========================================================
+        /* =========================================================
      MOBILE MENU
      ========================================================= */
-  const closeMenu = () => {
-    mainNav?.classList.remove("open");
-    menuBtn?.classList.remove("open");
-    menuBtn?.setAttribute("aria-expanded", "false");
-  };
+        const closeMenu = () => {
+          mainNav?.classList.remove("open");
+          menuBtn?.classList.remove("open");
+          menuBtn?.setAttribute("aria-expanded", "false");
+        };
 
-  if (menuBtn && mainNav) {
-    menuBtn.addEventListener("click", () => {
-      const isOpen = mainNav.classList.toggle("open");
-      menuBtn.classList.toggle("open", isOpen);
-      menuBtn.setAttribute("aria-expanded", String(isOpen));
-    });
+        if (menuBtn && mainNav) {
+          menuBtn.addEventListener("click", () => {
+            const isOpen = mainNav.classList.toggle("open");
+            menuBtn.classList.toggle("open", isOpen);
+            menuBtn.setAttribute("aria-expanded", String(isOpen));
+          });
 
-    // Close menu after clicking a link (mobile)
-    mainNav
-      .querySelectorAll("a")
-      .forEach((link) => link.addEventListener("click", closeMenu));
+          // Close menu after clicking a link (mobile)
+          mainNav
+            .querySelectorAll("a")
+            .forEach((link) => link.addEventListener("click", closeMenu));
 
-    // Close menu when clicking outside
-    document.addEventListener("click", (event) => {
-      if (!mainNav.contains(event.target) && !menuBtn.contains(event.target))
-        closeMenu();
-    });
-  }
+          // Close menu when clicking outside
+          document.addEventListener("click", (event) => {
+            if (
+              !mainNav.contains(event.target) &&
+              !menuBtn.contains(event.target)
+            )
+              closeMenu();
+          });
+        }
 
-  /* =========================================================
+        /* =========================================================
      SERVICES DROPDOWN (mobile: tap the arrow)
      ========================================================= */
-  document.querySelectorAll(".nav-dropdown").forEach((dd) => {
-    const btn = dd.querySelector(".drop-btn");
-    btn?.addEventListener("click", (event) => {
-      event.stopPropagation();
-      const isOpen = dd.classList.toggle("open");
-      btn.setAttribute("aria-expanded", String(isOpen));
-    });
-    // after choosing an item, close the list (and remove focus so it hides on desktop)
-    dd.querySelectorAll(".dropdown-menu a").forEach((link) => {
-      link.addEventListener("click", () => {
-        dd.classList.remove("open");
-        btn?.setAttribute("aria-expanded", "false");
-        link.blur();
-      });
-    });
-  });
+        document.querySelectorAll(".nav-dropdown").forEach((dd) => {
+          const btn = dd.querySelector(".drop-btn");
+          btn?.addEventListener("click", (event) => {
+            event.stopPropagation();
+            const isOpen = dd.classList.toggle("open");
+            btn.setAttribute("aria-expanded", String(isOpen));
+          });
+          // after choosing an item, close the list (and remove focus so it hides on desktop)
+          dd.querySelectorAll(".dropdown-menu a").forEach((link) => {
+            link.addEventListener("click", () => {
+              dd.classList.remove("open");
+              btn?.setAttribute("aria-expanded", "false");
+              link.blur();
+            });
+          });
+        });
 
-  /* =========================================================
+        /* =========================================================
      HERO SLIDER
      ========================================================= */
-  if (slides.length) {
-    let current = 0;
-    let autoTimer = null;
-    let isHovering = false; // true while the mouse is on the hero banner
-    let leaveTimer = null;
-    let mouseX = -1; // last mouse position on the page
-    let mouseY = -1;
-    let wasInside = false;
-    let lastTouch = 0; // phones: ignore the fake mouse events that come after a tap
-    const AUTO_TIME = 6000;
+        if (slides.length) {
+          let current = 0;
+          let autoTimer = null;
+          let isHovering = false; // true while the mouse is on the hero banner
+          let leaveTimer = null;
+          let mouseX = -1; // last mouse position on the page
+          let mouseY = -1;
+          let wasInside = false;
+          let lastTouch = 0; // phones: ignore the fake mouse events that come after a tap
+          const AUTO_TIME = 6000;
 
-    if (progressBar) progressBar.style.setProperty("--auto", `${AUTO_TIME}ms`);
+          if (progressBar)
+            progressBar.style.setProperty("--auto", `${AUTO_TIME}ms`);
 
-    /* ---------- Letter-by-letter heading animation ---------- */
-    function wrapHeroWords() {
-      document.querySelectorAll(".hero-slide h1").forEach((heading) => {
-        if (heading.dataset.wordsAnimated === "true") return;
+          /* ---------- Letter-by-letter heading animation ---------- */
+          function wrapHeroWords() {
+            document.querySelectorAll(".hero-slide h1").forEach((heading) => {
+              if (heading.dataset.wordsAnimated === "true") return;
 
-        let letterIndex = 0;
+              let letterIndex = 0;
 
-        function processNode(node, parent) {
-          // Text node -> split into words, then letters
-          if (node.nodeType === Node.TEXT_NODE) {
-            node.textContent.split(/(\s+)/).forEach((part) => {
-              if (!part) return;
+              function processNode(node, parent) {
+                // Text node -> split into words, then letters
+                if (node.nodeType === Node.TEXT_NODE) {
+                  node.textContent.split(/(\s+)/).forEach((part) => {
+                    if (!part) return;
 
-              if (/^\s+$/.test(part)) {
-                parent.appendChild(document.createTextNode(" "));
-                return;
+                    if (/^\s+$/.test(part)) {
+                      parent.appendChild(document.createTextNode(" "));
+                      return;
+                    }
+
+                    const word = document.createElement("span");
+                    word.className = "hero-word-wrap";
+
+                    part.split("").forEach((letter) => {
+                      const letterEl = document.createElement("span");
+                      letterEl.className = "hero-letter";
+                      letterEl.textContent = letter;
+                      letterEl.style.setProperty(
+                        "--letter-delay",
+                        `${0.2 + letterIndex * 0.03}s`,
+                      );
+                      word.appendChild(letterEl);
+                      letterIndex++;
+                    });
+
+                    parent.appendChild(word);
+                  });
+                  return;
+                }
+
+                // <br> tag
+                if (
+                  node.nodeType === Node.ELEMENT_NODE &&
+                  node.tagName === "BR"
+                ) {
+                  parent.appendChild(document.createElement("br"));
+                  return;
+                }
+
+                // Other elements (span etc.)
+                if (node.nodeType === Node.ELEMENT_NODE) {
+                  const clone = node.cloneNode(false);
+                  parent.appendChild(clone);
+                  Array.from(node.childNodes).forEach((child) =>
+                    processNode(child, clone),
+                  );
+                }
               }
 
-              const word = document.createElement("span");
-              word.className = "hero-word-wrap";
-
-              part.split("").forEach((letter) => {
-                const letterEl = document.createElement("span");
-                letterEl.className = "hero-letter";
-                letterEl.textContent = letter;
-                letterEl.style.setProperty(
-                  "--letter-delay",
-                  `${0.2 + letterIndex * 0.03}s`,
-                );
-                word.appendChild(letterEl);
-                letterIndex++;
-              });
-
-              parent.appendChild(word);
+              const fragment = document.createDocumentFragment();
+              Array.from(heading.childNodes).forEach((child) =>
+                processNode(child, fragment),
+              );
+              heading.innerHTML = "";
+              heading.appendChild(fragment);
+              heading.dataset.wordsAnimated = "true";
             });
-            return;
           }
 
-          // <br> tag
-          if (node.nodeType === Node.ELEMENT_NODE && node.tagName === "BR") {
-            parent.appendChild(document.createElement("br"));
-            return;
-          }
-
-          // Other elements (span etc.)
-          if (node.nodeType === Node.ELEMENT_NODE) {
-            const clone = node.cloneNode(false);
-            parent.appendChild(clone);
-            Array.from(node.childNodes).forEach((child) =>
-              processNode(child, clone),
+          function animateHeroWords() {
+            document
+              .querySelectorAll(".hero-slide h1")
+              .forEach((h) => h.classList.remove("animate-words"));
+            const activeHeading = document.querySelector(
+              ".hero-slide.active h1",
+            );
+            if (!activeHeading) return;
+            requestAnimationFrame(() =>
+              requestAnimationFrame(() =>
+                activeHeading.classList.add("animate-words"),
+              ),
             );
           }
-        }
 
-        const fragment = document.createDocumentFragment();
-        Array.from(heading.childNodes).forEach((child) =>
-          processNode(child, fragment),
-        );
-        heading.innerHTML = "";
-        heading.appendChild(fragment);
-        heading.dataset.wordsAnimated = "true";
-      });
-    }
+          /* ---------- Progress bar ---------- */
+          function restartProgress() {
+            if (!progressBar) return;
+            progressBar.style.setProperty("--auto", `${slideTime()}ms`);
+            progressBar.classList.remove("run");
+            void progressBar.offsetWidth; // force reflow so animation restarts
+            progressBar.classList.add("run");
+          }
+          function pauseProgress(paused) {
+            if (progressBar)
+              progressBar.style.animationPlayState = paused
+                ? "paused"
+                : "running";
+          }
 
-    function animateHeroWords() {
-      document
-        .querySelectorAll(".hero-slide h1")
-        .forEach((h) => h.classList.remove("animate-words"));
-      const activeHeading = document.querySelector(".hero-slide.active h1");
-      if (!activeHeading) return;
-      requestAnimationFrame(() =>
-        requestAnimationFrame(() =>
-          activeHeading.classList.add("animate-words"),
-        ),
-      );
-    }
+          wrapHeroWords();
 
-    /* ---------- Progress bar ---------- */
-    function restartProgress() {
-      if (!progressBar) return;
-      progressBar.style.setProperty("--auto", `${slideTime()}ms`);
-      progressBar.classList.remove("run");
-      void progressBar.offsetWidth; // force reflow so animation restarts
-      progressBar.classList.add("run");
-    }
-    function pauseProgress(paused) {
-      if (progressBar)
-        progressBar.style.animationPlayState = paused ? "paused" : "running";
-    }
+          /* ---------- Pagination dots ---------- */
+          const dots = [];
+          if (dotsWrap) {
+            slides.forEach((_, index) => {
+              const dot = document.createElement("button");
+              dot.type = "button";
+              dot.setAttribute("aria-label", `Go to slide ${index + 1}`);
+              dot.addEventListener("click", () => {
+                current = index;
+                showSlide(current, true);
+              });
+              dots.push(dot);
+              dotsWrap.appendChild(dot);
+            });
+          }
 
-    wrapHeroWords();
+          /* ---------- Hero video (slide 1): wide video for laptop, tall for mobile ---------- */
+          const heroVideo = document.getElementById("heroVideo");
+          if (heroVideo) {
+            const isTall = window.matchMedia(
+              "(max-width: 768px) and (orientation: portrait)",
+            ).matches;
+            heroVideo.src = isTall
+              ? heroVideo.dataset.tall
+              : heroVideo.dataset.wide;
+          }
+          // play the video only while its slide is showing, from the start each time
+          function syncVideo(index) {
+            if (!heroVideo) return;
+            if (slides[index].contains(heroVideo)) {
+              heroVideo.currentTime = 0;
+              heroVideo.play().catch(() => {});
+            } else {
+              heroVideo.pause();
+            }
+          }
 
-    /* ---------- Pagination dots ---------- */
-    const dots = [];
-    if (dotsWrap) {
-      slides.forEach((_, index) => {
-        const dot = document.createElement("button");
-        dot.type = "button";
-        dot.setAttribute("aria-label", `Go to slide ${index + 1}`);
-        dot.addEventListener("click", () => {
-          current = index;
-          showSlide(current, true);
-        });
-        dots.push(dot);
-        dotsWrap.appendChild(dot);
-      });
-    }
+          // each slide can have its own time: data-duration="18000" (ms). Others use AUTO_TIME.
+          function slideTime() {
+            return Number(slides[current].dataset.duration) || AUTO_TIME;
+          }
 
-    /* ---------- Hero video (slide 1): wide video for laptop, tall for mobile ---------- */
-    const heroVideo = document.getElementById("heroVideo");
-    if (heroVideo) {
-      const isTall = window.matchMedia(
-        "(max-width: 768px) and (orientation: portrait)",
-      ).matches;
-      heroVideo.src = isTall ? heroVideo.dataset.tall : heroVideo.dataset.wide;
-    }
-    // play the video only while its slide is showing, from the start each time
-    function syncVideo(index) {
-      if (!heroVideo) return;
-      if (slides[index].contains(heroVideo)) {
-        heroVideo.currentTime = 0;
-        heroVideo.play().catch(() => {});
-      } else {
-        heroVideo.pause();
-      }
-    }
+          /* ---------- Show slide ---------- */
+          function showSlide(index, restart = false) {
+            slides.forEach((slide, i) =>
+              slide.classList.toggle("active", i === index),
+            );
+            dots.forEach((dot, i) =>
+              dot.classList.toggle("active", i === index),
+            );
+            animateHeroWords();
+            syncVideo(index);
+            restartProgress();
+            if (isHovering) {
+              stopAuto();
+              pauseProgress(true);
+              return;
+            }
+            if (restart) startAuto();
+          }
 
-    // each slide can have its own time: data-duration="18000" (ms). Others use AUTO_TIME.
-    function slideTime() {
-      return Number(slides[current].dataset.duration) || AUTO_TIME;
-    }
+          function nextSlide() {
+            current = (current + 1) % slides.length;
+            showSlide(current);
+          }
+          function prevSlide() {
+            current = (current - 1 + slides.length) % slides.length;
+            showSlide(current);
+          }
 
-    /* ---------- Show slide ---------- */
-    function showSlide(index, restart = false) {
-      slides.forEach((slide, i) =>
-        slide.classList.toggle("active", i === index),
-      );
-      dots.forEach((dot, i) => dot.classList.toggle("active", i === index));
-      animateHeroWords();
-      syncVideo(index);
-      restartProgress();
-      if (isHovering) {
-        stopAuto();
-        pauseProgress(true);
-        return;
-      }
-      if (restart) startAuto();
-    }
+          /* ---------- Auto slide ---------- */
+          // true when the mouse is on the hero banner (checked two ways, so it never misses)
+          function mouseOnHero() {
+            return isHovering || pointInHero();
+          }
 
-    function nextSlide() {
-      current = (current + 1) % slides.length;
-      showSlide(current);
-    }
-    function prevSlide() {
-      current = (current - 1 + slides.length) % slides.length;
-      showSlide(current);
-    }
+          function startAuto() {
+            stopAuto();
+            if (mouseOnHero()) {
+              pauseProgress(true); // mouse is on the banner: stay on this slide
+              return;
+            }
+            autoTimer = setTimeout(() => {
+              if (mouseOnHero()) {
+                pauseProgress(true); // mouse came onto the banner: don't move
+                return;
+              }
+              nextSlide();
+              startAuto();
+            }, slideTime());
+            pauseProgress(false);
+          }
+          function stopAuto() {
+            if (autoTimer) {
+              clearTimeout(autoTimer);
+              autoTimer = null;
+            }
+          }
 
-    /* ---------- Auto slide ---------- */
-    // true when the mouse is on the hero banner (checked two ways, so it never misses)
-    function mouseOnHero() {
-      return isHovering || pointInHero();
-    }
-
-    function startAuto() {
-      stopAuto();
-      if (mouseOnHero()) {
-        pauseProgress(true); // mouse is on the banner: stay on this slide
-        return;
-      }
-      autoTimer = setTimeout(() => {
-        if (mouseOnHero()) {
-          pauseProgress(true); // mouse came onto the banner: don't move
-          return;
-        }
-        nextSlide();
-        startAuto();
-      }, slideTime());
-      pauseProgress(false);
-    }
-    function stopAuto() {
-      if (autoTimer) {
-        clearTimeout(autoTimer);
-        autoTimer = null;
-      }
-    }
-
-    showSlide(current);
-    startAuto();
-
-    /* ---------- Pause on hover, go to next slide 1 sec after cursor leaves ---------- */
-    // We watch where the mouse is on the whole page and check if it is inside the banner.
-    // This works the same in Firefox, Chrome and Edge.
-
-    function pointInHero() {
-      if (!hero || mouseX < 0) return false;
-      const r = hero.getBoundingClientRect();
-      return mouseX >= r.left && mouseX <= r.right && mouseY >= r.top && mouseY <= r.bottom;
-    }
-
-    function checkMouse() {
-      const inside = pointInHero();
-      if (inside && !wasInside) {
-        // mouse came onto the banner: stop
-        isHovering = true;
-        clearTimeout(leaveTimer);
-        stopAuto();
-        pauseProgress(true);
-      } else if (!inside && wasInside) {
-        // mouse left the banner: next slide after 1 second, then continue
-        isHovering = false;
-        clearTimeout(leaveTimer);
-        leaveTimer = setTimeout(() => {
-          nextSlide();
+          showSlide(current);
           startAuto();
-        }, 1000);
-      }
-      wasInside = inside;
-    }
 
-    document.addEventListener("touchstart", () => { lastTouch = Date.now(); }, { passive: true });
-    document.addEventListener("mousemove", (e) => {
-      if (Date.now() - lastTouch < 1000) return;
-      mouseX = e.clientX;
-      mouseY = e.clientY;
-      checkMouse();
-    });
-    // scrolling moves the banner under a still mouse, so check again
-    window.addEventListener("scroll", checkMouse, { passive: true });
-    // mouse went out of the browser window
-    document.documentElement.addEventListener("mouseleave", () => {
-      mouseX = -1;
-      mouseY = -1;
-      checkMouse();
-    });
+          /* ---------- Pause on hover, go to next slide 1 sec after cursor leaves ---------- */
+          // We watch where the mouse is on the whole page and check if it is inside the banner.
+          // This works the same in Firefox, Chrome and Edge.
 
-    /* ---------- Swipe on mobile ---------- */
-    let touchX = null;
-    hero?.addEventListener(
-      "touchstart",
-      (e) => {
-        touchX = e.touches[0].clientX;
-      },
-      { passive: true },
-    );
-    hero?.addEventListener("touchend", (e) => {
-      if (touchX === null) return;
-      const diff = e.changedTouches[0].clientX - touchX;
-      if (Math.abs(diff) > 50) {
-        diff < 0 ? nextSlide() : prevSlide();
-        startAuto();
-      }
-      touchX = null;
-    });
+          function pointInHero() {
+            if (!hero || mouseX < 0) return false;
+            const r = hero.getBoundingClientRect();
+            return (
+              mouseX >= r.left &&
+              mouseX <= r.right &&
+              mouseY >= r.top &&
+              mouseY <= r.bottom
+            );
+          }
 
-    /* ---------- Keyboard arrows ---------- */
-    document.addEventListener("keydown", (e) => {
-      if (applyModal?.classList.contains("open")) return;
-      if (document.getElementById("lightbox")?.classList.contains("open"))
-        return;
-      if (e.key === "ArrowRight") {
-        nextSlide();
-        startAuto();
-      }
-      if (e.key === "ArrowLeft") {
-        prevSlide();
-        startAuto();
-      }
-    });
-  }
+          function checkMouse() {
+            const inside = pointInHero();
+            if (inside && !wasInside) {
+              // mouse came onto the banner: stop
+              isHovering = true;
+              clearTimeout(leaveTimer);
+              stopAuto();
+              pauseProgress(true);
+            } else if (!inside && wasInside) {
+              // mouse left the banner: next slide after 1 second, then continue
+              isHovering = false;
+              clearTimeout(leaveTimer);
+              leaveTimer = setTimeout(() => {
+                nextSlide();
+                startAuto();
+              }, 1000);
+            }
+            wasInside = inside;
+          }
 
-  /* =========================================================
+          document.addEventListener(
+            "touchstart",
+            () => {
+              lastTouch = Date.now();
+            },
+            { passive: true },
+          );
+          document.addEventListener("mousemove", (e) => {
+            if (Date.now() - lastTouch < 1000) return;
+            mouseX = e.clientX;
+            mouseY = e.clientY;
+            checkMouse();
+          });
+          // scrolling moves the banner under a still mouse, so check again
+          window.addEventListener("scroll", checkMouse, { passive: true });
+          // mouse went out of the browser window
+          document.documentElement.addEventListener("mouseleave", () => {
+            mouseX = -1;
+            mouseY = -1;
+            checkMouse();
+          });
+
+          /* ---------- Swipe on mobile ---------- */
+          let touchX = null;
+          hero?.addEventListener(
+            "touchstart",
+            (e) => {
+              touchX = e.touches[0].clientX;
+            },
+            { passive: true },
+          );
+          hero?.addEventListener("touchend", (e) => {
+            if (touchX === null) return;
+            const diff = e.changedTouches[0].clientX - touchX;
+            if (Math.abs(diff) > 50) {
+              diff < 0 ? nextSlide() : prevSlide();
+              startAuto();
+            }
+            touchX = null;
+          });
+
+          /* ---------- Keyboard arrows ---------- */
+          document.addEventListener("keydown", (e) => {
+            if (applyModal?.classList.contains("open")) return;
+            if (document.getElementById("lightbox")?.classList.contains("open"))
+              return;
+            if (e.key === "ArrowRight") {
+              nextSlide();
+              startAuto();
+            }
+            if (e.key === "ArrowLeft") {
+              prevSlide();
+              startAuto();
+            }
+          });
+        }
+
+        /* =========================================================
      HEADER SHADOW + ACTIVE NAV LINK + BACK TO TOP
      ========================================================= */
-  const navLinks = Array.from(document.querySelectorAll("#mainNav a")).filter(
-    (a) => {
-      const href = a.getAttribute("href") || "";
-      return (
-        href.startsWith("#") &&
-        href.length > 1 &&
-        !a.classList.contains("nav-cta-mobile") &&
-        !a.closest(".dropdown-menu")
-      );
-    },
-  );
+        const navLinks = Array.from(
+          document.querySelectorAll("#mainNav a"),
+        ).filter((a) => {
+          const href = a.getAttribute("href") || "";
+          return (
+            href.startsWith("#") &&
+            href.length > 1 &&
+            !a.classList.contains("nav-cta-mobile") &&
+            !a.closest(".dropdown-menu")
+          );
+        });
 
-  function onScroll() {
-    const y = window.scrollY;
+        function onScroll() {
+          const y = window.scrollY;
 
-    header?.classList.toggle("scrolled", y > 10);
-    backToTop?.classList.toggle("show", y > 600);
+          header?.classList.toggle("scrolled", y > 10);
+          backToTop?.classList.toggle("show", y > 600);
 
-    const probe = y + 160;
-    let activeHref = "#home";
-    let best = -1;
+          const probe = y + 160;
+          let activeHref = "#home";
+          let best = -1;
 
-    navLinks.forEach((a) => {
-      const section = document.querySelector(a.getAttribute("href"));
-      if (!section) return;
-      const top = section.getBoundingClientRect().top + window.scrollY;
-      if (top <= probe && top > best) {
-        best = top;
-        activeHref = a.getAttribute("href");
-      }
-    });
+          navLinks.forEach((a) => {
+            const section = document.querySelector(a.getAttribute("href"));
+            if (!section) return;
+            const top = section.getBoundingClientRect().top + window.scrollY;
+            if (top <= probe && top > best) {
+              best = top;
+              activeHref = a.getAttribute("href");
+            }
+          });
 
-    // Our Projects is part of Services, so highlight "Services" there
-    const projects = document.getElementById("projects");
-    if (projects) {
-      const pTop = projects.getBoundingClientRect().top + window.scrollY;
-      if (pTop <= probe && pTop > best) activeHref = "#services";
-    }
+          // Our Projects is part of Services, so highlight "Services" there
+          const projects = document.getElementById("projects");
+          if (projects) {
+            const pTop = projects.getBoundingClientRect().top + window.scrollY;
+            if (pTop <= probe && pTop > best) activeHref = "#services";
+          }
 
-    navLinks.forEach((a) =>
-      a.classList.toggle("active", a.getAttribute("href") === activeHref),
-    );
-  }
+          navLinks.forEach((a) =>
+            a.classList.toggle("active", a.getAttribute("href") === activeHref),
+          );
+        }
 
-  window.addEventListener("scroll", onScroll, { passive: true });
-  onScroll();
+        window.addEventListener("scroll", onScroll, { passive: true });
+        onScroll();
 
-  /* =========================================================
+        /* =========================================================
      SCROLL REVEAL ANIMATION
      ========================================================= */
-  const revealEls = document.querySelectorAll(".reveal");
+        const revealEls = document.querySelectorAll(".reveal");
 
-  if ("IntersectionObserver" in window) {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("in-view");
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.12, rootMargin: "0px 0px -40px 0px" },
-    );
+        if ("IntersectionObserver" in window) {
+          const observer = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add("in-view");
+                  observer.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.12, rootMargin: "0px 0px -40px 0px" },
+          );
 
-    // Small stagger for cards placed side by side
-    revealEls.forEach((el) => {
-      const siblings = Array.from(el.parentElement.children).filter((c) =>
-        c.classList.contains("reveal"),
-      );
-      const i = siblings.indexOf(el);
-      if (siblings.length > 1)
-        el.style.transitionDelay = `${Math.min(i, 5) * 0.08}s`;
-      observer.observe(el);
-    });
-  } else {
-    revealEls.forEach((el) => el.classList.add("in-view"));
-  }
+          // Small stagger for cards placed side by side
+          revealEls.forEach((el) => {
+            const siblings = Array.from(el.parentElement.children).filter((c) =>
+              c.classList.contains("reveal"),
+            );
+            const i = siblings.indexOf(el);
+            if (siblings.length > 1)
+              el.style.transitionDelay = `${Math.min(i, 5) * 0.08}s`;
+            observer.observe(el);
+          });
+        } else {
+          revealEls.forEach((el) => el.classList.add("in-view"));
+        }
 
-  /* =========================================================
+        /* =========================================================
      CARD CLICK — ZOOM IN & OUT ANIMATION
      ========================================================= */
-  document
-    .querySelectorAll(
-      ".vmv-card, .service-card, .product-card, .policy-card, .job-card, .leader-card",
-    )
-    .forEach((card) => {
-      card.addEventListener("click", (event) => {
-        // Don't animate when a button or link inside the card is clicked
-        if (event.target.closest("a, button")) return;
+        document
+          .querySelectorAll(
+            ".vmv-card, .service-card, .product-card, .policy-card, .job-card, .leader-card",
+          )
+          .forEach((card) => {
+            card.addEventListener("click", (event) => {
+              // Don't animate when a button or link inside the card is clicked
+              if (event.target.closest("a, button")) return;
 
-        card.classList.remove("card-zoom");
-        void card.offsetWidth; // restart animation on every click
-        card.classList.add("card-zoom");
-      });
-      card.addEventListener("animationend", () =>
-        card.classList.remove("card-zoom"),
-      );
-    });
+              card.classList.remove("card-zoom");
+              void card.offsetWidth; // restart animation on every click
+              card.classList.add("card-zoom");
+            });
+            card.addEventListener("animationend", () =>
+              card.classList.remove("card-zoom"),
+            );
+          });
 
-  /* =========================================================
+        /* =========================================================
      MISSION VIEW MORE / VIEW LESS
      ========================================================= */
-  const toggleBtn = document.querySelector(".btn-view-toggle");
-  const missionFull = document.querySelector(".mission-full");
+        const toggleBtn = document.querySelector(".btn-view-toggle");
+        const missionFull = document.querySelector(".mission-full");
 
-  if (toggleBtn && missionFull) {
-    toggleBtn.addEventListener("click", () => {
-      const isOpen = missionFull.classList.toggle("open");
-      toggleBtn.innerHTML = isOpen
-        ? 'View Less <span aria-hidden="true">↑</span>'
-        : 'View More <span aria-hidden="true">→</span>';
-      toggleBtn.setAttribute("aria-expanded", String(isOpen));
-    });
-  }
+        if (toggleBtn && missionFull) {
+          toggleBtn.addEventListener("click", () => {
+            const isOpen = missionFull.classList.toggle("open");
+            toggleBtn.innerHTML = isOpen
+              ? 'View Less <span aria-hidden="true">↑</span>'
+              : 'View More <span aria-hidden="true">→</span>';
+            toggleBtn.setAttribute("aria-expanded", String(isOpen));
+          });
+        }
 
-  /* =========================================================
+        /* =========================================================
      CLIENT LOGOS — duplicate list for seamless scrolling
      ========================================================= */
-  const clientsList = document.getElementById("clientsList");
-  if (clientsList) {
-    const original = Array.from(clientsList.children);
-    // Repeat logos until the strip is wide enough, then double it for the loop
-    let copies = Math.max(1, Math.ceil(8 / original.length));
-    for (let c = 1; c < copies; c++) {
-      original.forEach((li) => clientsList.appendChild(li.cloneNode(true)));
-    }
-    Array.from(clientsList.children).forEach((li) => {
-      const clone = li.cloneNode(true);
-      clone.setAttribute("aria-hidden", "true");
-      clientsList.appendChild(clone);
-    });
-  }
+        const clientsList = document.getElementById("clientsList");
+        if (clientsList) {
+          const original = Array.from(clientsList.children);
+          // Repeat logos until the strip is wide enough, then double it for the loop
+          let copies = Math.max(1, Math.ceil(8 / original.length));
+          for (let c = 1; c < copies; c++) {
+            original.forEach((li) =>
+              clientsList.appendChild(li.cloneNode(true)),
+            );
+          }
+          Array.from(clientsList.children).forEach((li) => {
+            const clone = li.cloneNode(true);
+            clone.setAttribute("aria-hidden", "true");
+            clientsList.appendChild(clone);
+          });
+        }
 
-  /* =========================================================
+        /* =========================================================
      OUR PROJECTS — LIGHTBOX (click a photo to see it big)
      ========================================================= */
-  const lightbox = document.getElementById("lightbox");
-  const lbImg = document.getElementById("lbImg");
-  const lbCaption = document.getElementById("lbCaption");
-  const projectItems = Array.from(document.querySelectorAll(".project-item"));
-  let lbIndex = 0;
+        const lightbox = document.getElementById("lightbox");
+        const lbImg = document.getElementById("lbImg");
+        const lbCaption = document.getElementById("lbCaption");
+        const projectItems = Array.from(
+          document.querySelectorAll(".project-item"),
+        );
+        let lbIndex = 0;
 
-  function showPhoto(index) {
-    lbIndex = (index + projectItems.length) % projectItems.length; // loop around
-    const item = projectItems[lbIndex];
-    lbImg.src = item.getAttribute("href");
-    lbImg.alt = item.dataset.caption || "";
-    lbCaption.textContent = item.dataset.caption || "";
-  }
+        function showPhoto(index) {
+          lbIndex = (index + projectItems.length) % projectItems.length; // loop around
+          const item = projectItems[lbIndex];
+          lbImg.src = item.getAttribute("href");
+          lbImg.alt = item.dataset.caption || "";
+          lbCaption.textContent = item.dataset.caption || "";
+        }
 
-  function openLightbox(index) {
-    showPhoto(index);
-    lightbox.classList.add("open");
-    lightbox.setAttribute("aria-hidden", "false");
-    document.body.classList.add("no-scroll");
-  }
+        function openLightbox(index) {
+          showPhoto(index);
+          lightbox.classList.add("open");
+          lightbox.setAttribute("aria-hidden", "false");
+          document.body.classList.add("no-scroll");
+        }
 
-  function closeLightbox() {
-    lightbox.classList.remove("open");
-    lightbox.setAttribute("aria-hidden", "true");
-    document.body.classList.remove("no-scroll");
-  }
+        function closeLightbox() {
+          lightbox.classList.remove("open");
+          lightbox.setAttribute("aria-hidden", "true");
+          document.body.classList.remove("no-scroll");
+        }
 
-  if (lightbox && projectItems.length) {
-    projectItems.forEach((item, i) => {
-      item.addEventListener("click", (event) => {
-        event.preventDefault(); // stay on the page, don't open the image file
-        openLightbox(i);
-      });
-    });
+        if (lightbox && projectItems.length) {
+          projectItems.forEach((item, i) => {
+            item.addEventListener("click", (event) => {
+              event.preventDefault(); // stay on the page, don't open the image file
+              openLightbox(i);
+            });
+          });
 
-    lightbox
-      .querySelector(".lb-close")
-      .addEventListener("click", closeLightbox);
-    lightbox
-      .querySelector(".lb-prev")
-      .addEventListener("click", () => showPhoto(lbIndex - 1));
-    lightbox
-      .querySelector(".lb-next")
-      .addEventListener("click", () => showPhoto(lbIndex + 1));
+          lightbox
+            .querySelector(".lb-close")
+            .addEventListener("click", closeLightbox);
+          lightbox
+            .querySelector(".lb-prev")
+            .addEventListener("click", () => showPhoto(lbIndex - 1));
+          lightbox
+            .querySelector(".lb-next")
+            .addEventListener("click", () => showPhoto(lbIndex + 1));
 
-    // click on the dark background closes it
-    lightbox.addEventListener("click", (event) => {
-      if (event.target === lightbox) closeLightbox();
-    });
+          // click on the dark background closes it
+          lightbox.addEventListener("click", (event) => {
+            if (event.target === lightbox) closeLightbox();
+          });
 
-    // keyboard: Esc closes, arrows change photo
-    document.addEventListener("keydown", (e) => {
-      if (!lightbox.classList.contains("open")) return;
-      if (e.key === "Escape") closeLightbox();
-      if (e.key === "ArrowRight") showPhoto(lbIndex + 1);
-      if (e.key === "ArrowLeft") showPhoto(lbIndex - 1);
-    });
+          // keyboard: Esc closes, arrows change photo
+          document.addEventListener("keydown", (e) => {
+            if (!lightbox.classList.contains("open")) return;
+            if (e.key === "Escape") closeLightbox();
+            if (e.key === "ArrowRight") showPhoto(lbIndex + 1);
+            if (e.key === "ArrowLeft") showPhoto(lbIndex - 1);
+          });
 
-    // swipe on phones
-    let lbTouchX = null;
-    lightbox.addEventListener(
-      "touchstart",
-      (e) => {
-        lbTouchX = e.touches[0].clientX;
-      },
-      { passive: true },
-    );
-    lightbox.addEventListener("touchend", (e) => {
-      if (lbTouchX === null) return;
-      const diff = e.changedTouches[0].clientX - lbTouchX;
-      if (Math.abs(diff) > 50) showPhoto(diff < 0 ? lbIndex + 1 : lbIndex - 1);
-      lbTouchX = null;
-    });
-  }
+          // swipe on phones
+          let lbTouchX = null;
+          lightbox.addEventListener(
+            "touchstart",
+            (e) => {
+              lbTouchX = e.touches[0].clientX;
+            },
+            { passive: true },
+          );
+          lightbox.addEventListener("touchend", (e) => {
+            if (lbTouchX === null) return;
+            const diff = e.changedTouches[0].clientX - lbTouchX;
+            if (Math.abs(diff) > 50)
+              showPhoto(diff < 0 ? lbIndex + 1 : lbIndex - 1);
+            lbTouchX = null;
+          });
+        }
 
-  /* =========================================================
+        /* =========================================================
      CAREERS — APPLY MODAL
      ========================================================= */
-  const openApply = (role) => {
-    if (appliedRole) appliedRole.textContent = role;
-    applyModal?.classList.add("open");
-    applyModal?.setAttribute("aria-hidden", "false");
-    document.body.classList.add("no-scroll");
-    setTimeout(() => applyModal?.querySelector("input")?.focus(), 200);
-  };
+        const openApply = (role) => {
+          if (appliedRole) appliedRole.textContent = role;
+          applyModal?.classList.add("open");
+          applyModal?.setAttribute("aria-hidden", "false");
+          document.body.classList.add("no-scroll");
+          setTimeout(() => applyModal?.querySelector("input")?.focus(), 200);
+        };
 
-  const closeApply = () => {
-    applyModal?.classList.remove("open");
-    applyModal?.setAttribute("aria-hidden", "true");
-    document.body.classList.remove("no-scroll");
-  };
+        const closeApply = () => {
+          applyModal?.classList.remove("open");
+          applyModal?.setAttribute("aria-hidden", "true");
+          document.body.classList.remove("no-scroll");
+        };
 
-  document.querySelectorAll(".apply-btn").forEach((button) => {
-    button.addEventListener("click", () =>
-      openApply(button.dataset.role || "Position"),
-    );
-  });
+        document.querySelectorAll(".apply-btn").forEach((button) => {
+          button.addEventListener("click", () =>
+            openApply(button.dataset.role || "Position"),
+          );
+        });
 
-  applyModal
-    ?.querySelectorAll("[data-close]")
-    .forEach((el) => el.addEventListener("click", closeApply));
+        applyModal
+          ?.querySelectorAll("[data-close]")
+          .forEach((el) => el.addEventListener("click", closeApply));
 
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && applyModal?.classList.contains("open"))
-      closeApply();
-  });
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape" && applyModal?.classList.contains("open"))
+            closeApply();
+        });
 
-  if (careersForm) {
-    careersForm.addEventListener("submit", () => {
-      // the form now really sends to info@sgen.in
-      const role = document.getElementById("appliedRole");
-      const pos = document.getElementById("positionField");
-      if (role && pos) pos.value = role.textContent;
-      const btn = careersForm.querySelector("button[type='submit']");
-      if (btn) btn.textContent = "Sending...";
-    });
-  }
+        if (careersForm) {
+          careersForm.addEventListener("submit", () => {
+            // the form now really sends to info@sgen.in
+            const role = document.getElementById("appliedRole");
+            const pos = document.getElementById("positionField");
+            if (role && pos) pos.value = role.textContent;
+            const btn = careersForm.querySelector("button[type='submit']");
+            if (btn) btn.textContent = "Sending...";
+          });
+        }
 
-  /* =========================================================
+        /* =========================================================
      CONTACT FORM
      ========================================================= */
-  if (contactForm) {
-    contactForm.addEventListener("submit", () => {
-      // the form now really sends to info@sgen.in
-      const btn = contactForm.querySelector("button[type='submit']");
-      if (btn) btn.textContent = "Sending...";
-    });
-  }
-});
-
+        if (contactForm) {
+          contactForm.addEventListener("submit", () => {
+            // the form now really sends to info@sgen.in
+            const btn = contactForm.querySelector("button[type='submit']");
+            if (btn) btn.textContent = "Sending...";
+          });
+        }
+      });
     </script>
     <script>
       /* Certificates: click a card to see it full size (uses the photo that is already showing) */
@@ -2599,7 +3257,9 @@ document.addEventListener("DOMContentLoaded", () => {
             lbImg.src = img.currentSrc || img.src;
             lbImg.alt = img.alt;
             lbCap.textContent = card.querySelector("h4").textContent;
-            arrows.forEach(function (a) { a.style.display = "none"; });
+            arrows.forEach(function (a) {
+              a.style.display = "none";
+            });
             lb.classList.add("open");
             lb.setAttribute("aria-hidden", "false");
             document.body.classList.add("no-scroll");
@@ -2608,7 +3268,9 @@ document.addEventListener("DOMContentLoaded", () => {
         // show the arrows again when a project photo is opened
         document.querySelectorAll(".project-item").forEach(function (item) {
           item.addEventListener("click", function () {
-            arrows.forEach(function (a) { a.style.display = ""; });
+            arrows.forEach(function (a) {
+              a.style.display = "";
+            });
           });
         });
       })();
