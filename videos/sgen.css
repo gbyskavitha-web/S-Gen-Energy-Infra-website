@@ -3462,3 +3462,13 @@ html {
     gap: 4px 22px;
   }
 }
+/*======Hero -Text not touching the edges=====*/
+.hero-slide {
+  transform: scale(1.03);
+}
+@media (max-width: 1200px) {
+  .hero-content {
+    padding-left: 40px;
+    padding-right: 32px;
+  }
+}
